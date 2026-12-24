@@ -1,0 +1,4 @@
+platform,bookings_count,total_nights,gross_revenue_eur,total_commission_eur,net_revenue_eur,avg_daily_rate_eur,avg_guest_rating
+Expedia,18,82,10651.36,1917.24,8734.12,129.89,8.57
+Direct,21,85,13324.55,0.0,13324.55,156.76,8.5
+Booking.com,40,151,26033.65,3905.04,22128.61,172.41,8.27
